@@ -1,0 +1,40 @@
+{
+	"name": "nepali-date-picker",
+	"version": "1.0.0",
+	"description": "A React component for Nepali date picker",
+	"main": "dist/index.js",
+	"module": "dist/index.esm.js",
+	"types": "dist/index.d.ts",
+	"files": [
+		"dist"
+	],
+	"scripts": {
+		"build": "echo 'Build script - configure your build tool here'",
+		"prepublishOnly": "npm run build",
+		"demo": "cd demo && pnpm install && pnpm dev",
+		"test:demo": "cd demo && pnpm install && pnpm dev"
+	},
+	"keywords": [
+		"nepali",
+		"date",
+		"picker",
+		"react",
+		"component"
+	],
+	"author": "",
+	"license": "MIT",
+	"peerDependencies": {
+		"react": ">=16.8.0",
+		"react-dom": ">=16.8.0"
+	},
+	"dependencies": {
+		"moment-timezone": "^0.6.0"
+	},
+	"devDependencies": {
+		"@types/react": "^18.0.0",
+		"@types/react-dom": "^18.0.0",
+		"tailwindcss": "^3.4.0",
+		"postcss": "^8.4.0",
+		"autoprefixer": "^10.4.0"
+	}
+}
